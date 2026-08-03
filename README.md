@@ -42,6 +42,10 @@ Sampling the squared wavefunction preserves it.
 
 ## Results
 
+![Running mean converging to the weak value](figures/convergence.png)
+
+![Validity condition sweep](figures/validity_sweep.png)
+
 **`figures/convergence.png`** — a single reading is uninformative because
 Δ ≫ |A_w|, but averaging over N post-selected particles shrinks the uncertainty
 as Δ/√N while the mean stays at A_w. Three independent seeds converge to
