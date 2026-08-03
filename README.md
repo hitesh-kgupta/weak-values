@@ -44,12 +44,12 @@ Sampling the squared wavefunction preserves it.
 
 ![Running mean converging to the weak value](figures/convergence.png)
 
-![Validity condition sweep](figures/validity_sweep.png)
-
 **`figures/convergence.png`** — a single reading is uninformative because
 Δ ≫ |A_w|, but averaging over N post-selected particles shrinks the uncertainty
 as Δ/√N while the mean stays at A_w. Three independent seeds converge to
 99.75 ± 0.7 against an exact value of 99.751.
+
+![Validity condition sweep](figures/validity_sweep.png)
 
 **`figures/validity_sweep.png`** — sweeping Δ confirms the AAV validity
 condition Δ ≫ |A_w|. At Δ = 20 the measured shift is only 13.8; by Δ = 1000 it
