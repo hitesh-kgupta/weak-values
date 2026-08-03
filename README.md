@@ -6,8 +6,7 @@ pre- and post-selected spin-½ particle yields a pointer shift of **100** —
 far outside the eigenvalue range [−1, +1].
 
 Course project, Department of Physics, IIT Delhi (Jan–May 2026), supervised by
-Prof. Suprit Singh. Simulation and numerics by Hitesh Kumar Gupta; project with
-Manav Vaibhav Bakshi and Tushar.
+Prof. Suprit Singh. Simulation and numerics by Hitesh Kumar Gupta.
 
 ## The effect
 
